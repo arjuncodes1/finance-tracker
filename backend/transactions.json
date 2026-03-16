@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "amount": 50.0,
+    "type": "expense",
+    "category": "food",
+    "note": "",
+    "active": false
+  },
+  {
+    "id": 2,
+    "amount": 50.0,
+    "type": "income",
+    "category": "income",
+    "note": "",
+    "active": false
+  },
+  {
+    "id": 3,
+    "amount": 10.0,
+    "type": "income",
+    "category": "",
+    "note": "",
+    "active": false
+  },
+  {
+    "id": 4,
+    "amount": 10.0,
+    "type": "expense",
+    "category": "",
+    "note": "",
+    "active": false
+  },
+  {
+    "id": 5,
+    "amount": 10.0,
+    "type": "expense",
+    "category": "",
+    "note": "",
+    "active": false
+  },
+  {
+    "id": 6,
+    "amount": 10.0,
+    "type": "expense",
+    "category": "",
+    "note": "",
+    "active": false
+  },
+  {
+    "id": 7,
+    "amount": 10.0,
+    "type": "expense",
+    "category": "",
+    "note": "",
+    "active": false
+  },
+  {
+    "id": 8,
+    "amount": 10.0,
+    "type": "expense",
+    "category": "",
+    "note": "",
+    "active": false
+  },
+  {
+    "id": 9,
+    "amount": 60.0,
+    "type": "expense",
+    "category": "",
+    "note": "",
+    "timestamp": "2025-11-08 11:04:53",
+    "active": false
+  },
+  {
+    "id": 10,
+    "amount": 30.0,
+    "type": "income",
+    "category": "",
+    "note": "",
+    "timestamp": "2025-11-08 13:43:16",
+    "active": true
+  },
+  {
+    "id": 11,
+    "user": "arjun1",
+    "amount": 20.0,
+    "type": "expense",
+    "category": "",
+    "note": "",
+    "timestamp": "2025-11-08 15:59:52",
+    "active": true
+  },
+  {
+    "id": 12,
+    "user": "arjun",
+    "amount": 20.0,
+    "type": "expense",
+    "category": "",
+    "note": "",
+    "timestamp": "2025-11-08 16:00:23",
+    "active": false
+  }
+]

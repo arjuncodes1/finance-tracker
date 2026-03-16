@@ -1,0 +1,8 @@
+{
+  "arjun": {
+    "password_hash": "scrypt:32768:8:1$7bnGM29KTJ9ImTnW$b4e834a13af7fe31e695be0768772a0031a0cfce661ba0051b0e08afd5722a83830b94a8660e9db5857905c91668875283dafa8e233363eb94ec83662356eba2"
+  },
+  "arjun1": {
+    "password_hash": "scrypt:32768:8:1$WBT77l5vSxNfFgOx$a36ac22a78ea2b50955f8d209b31f950134c242054eeba3d6993f17feab1441a10da9bfb027c8aa10136d6afa77a4a5ad097950397825b5caf879a19b11d5e56"
+  }
+}
